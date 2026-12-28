@@ -528,7 +528,7 @@ form input, form textarea {
   src: local(Poppins-Bold), url(./fonts/ttf/Poppins-Bold.ttf);
 }
 
-.bar-percent, .Exp-t1, .parag, .desc-atuacao, .desc-port, .des-design, .des-web, .des-motion, .p-div, .rodape, .lista-s, .t-cl-port, .desc-ctt, .field, .textarea, .pop-ups {
+.bar-percent, .parag, .desc-atuacao, .desc-port, .des-design, .des-web, .des-motion, .p-div, .rodape, .lista-s, .t-cl-port, .desc-ctt, .textarea, .pop-ups {
   font-family: lato-regular;
 }
 
@@ -544,12 +544,12 @@ form input, form textarea {
   font-family: Poppins-SemiBold;
 }
 
-.t-sobre, .Exp-t2, .tt-atuacao, .tt-port, .tit-div, .tt-ctt, .ligue, .t-mail {
+.t-sobre, .tt-atuacao, .tt-port, .tit-div, .tt-ctt, .ligue, .t-mail {
   font-family: Poppins-Bold;
 }
 
 /*topos*/
-.top-sobre, .top-port {
+.top-sobre {
   margin-top: -111px;
   position: absolute;
   width: 100%;
@@ -584,7 +584,7 @@ form input, form textarea {
 
 .bars-container {
   margin-top: 50px;
-  margin-bottom: 15px;
+  margin-bottom: 10px;
 }
 
 .navbar-toggler {
@@ -601,17 +601,17 @@ form input, form textarea {
   font-size: 27px;
 }
 
+.banner-area .container {
+  padding-left: 0;
+  padding-right: 0;
+}
+
 .pop-ups {
   padding: 25px;
 }
 
 .banner2 {
   width: 100%;
-}
-
-.banner-area .container {
-  padding-left: 0;
-  padding-right: 0;
 }
 
 @media(min-width: 984px) {
@@ -641,6 +641,35 @@ form input, form textarea {
     margin: 0 auto;
     width: 984px;
     position: relative;
+  }
+
+  .about .container {
+    /*margin: -41px auto 0;*/
+    width: 984px;
+    position: relative;
+    padding: 40px;
+    
+  }
+
+  .t-apres {
+    
+    font-size: 20px;
+  }
+
+  .parag {
+    font-size: 15px;
+    line-height: 20px;
+    text-align: justify;
+  }
+
+  .lista-s {
+    font-size: 14px;
+    line-height: 20px;
+    text-align: left;
+    list-style: none;
+    gap: 5px;
+    columns: 2;
+    margin-bottom: 15px;
   }
 
   .experiencia {
@@ -735,59 +764,6 @@ form input, form textarea {
     position: relative;
 }}
 
-@media(min-width: 768px) {
-  .about .container {
-    width: calc(100% - 18px);
-    max-width: 984px;
-    padding: 40px 48px;
-  }
-
-  .about .row {
-    align-items: center;
-  }
-
-  .about .row > .col-sm-12:first-child {
-    flex: 0 0 46%;
-    max-width: 46%;
-  }
-
-  .about .row > .texto-b2 {
-    flex: 0 0 54%;
-    max-width: 54%;
-    padding: 0;
-  }
-
-  .about .t-apres {
-    font-size: 20px;
-  }
-
-  .about .parag {
-    font-size: 15px;
-    line-height: 20px;
-    text-align: justify;
-  }
-
-  .about .lista-s {
-    font-size: 14px;
-    line-height: 20px;
-    text-align: left;
-    list-style: none;
-    gap: 5px;
-    columns: 2;
-    margin-bottom: 15px;
-  }
-
-  .about .profile {
-    margin-bottom: 0;
-    text-align: left !important;
-  }
-
-  .about .profile img {
-    width: 293px;
-    max-width: 100%;
-  }
-}
-
 /* tecnologia e dados */
 .tech { background-color: #000000; color: white; padding: 0 0 60px 0; scroll-margin-top: 80px; }
 .tech h2 { font-family: Poppins-Bold; font-size: 27px; color: #70e332; }
@@ -839,12 +815,12 @@ form input, form textarea {
 
 /* projetos: alinhamento dos botões */
 .tech-projeto { display: flex; flex-direction: column; }
-.tech-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; }
+.tech-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; justify-content: flex-end; }
 .tech-botoes { align-items: center; gap: 10px 15px; }
 .tech-links a, .tech-botoes a { margin: 0; }
 
 @media (min-width: 768px) {
-  .tech-links, .tech-botoes { justify-content: flex-end; }
+  .tech-botoes { justify-content: flex-end; }
 }
 
 @media (max-width: 767px) {
@@ -880,6 +856,3 @@ form input, form textarea {
   .contato .telefone, .contato .mail { grid-template-columns: 30px 190px; }
   .contato .tel-ico, .contato .mail-ico { justify-self: center; }
 }
-
-/* projetos: botões dos cards à direita em todas as telas */
-.tech-projeto .tech-links { justify-content: flex-end; }

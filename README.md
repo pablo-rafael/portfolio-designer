@@ -27,34 +27,36 @@ O portfólio foi planejado seguindo conceitos sólidos de **Design Thinking**, t
 
 ## 🛠️ Tecnologias Utilizadas
 
-Para garantir um código leve, limpo e de excelente desempenho, a arquitetura do projeto utiliza tecnologias web nativas (Vanilla Web Techs):
+O site é estático e combina tecnologias web nativas com bibliotecas locais:
 
 *   **HTML5:** Estruturação semântica de layouts e foco em acessibilidade.
-*   **CSS3 Avançado:** Flexbox para alinhamento e distribuição da grade de projetos, efeitos modernos de hover/transição e Media Queries dedicadas.
-*   **JavaScript (Vanilla):** Lógica dinâmica para interatividade da interface e manipulação de classes para navegação mobile.
+*   **CSS3:** Layout responsivo, com Bootstrap 4.5 e estilos próprios.
+*   **JavaScript:** Interatividade com jQuery, Bootstrap e Lightbox.
+*   **Formulário:** Envio de mensagens pelo Formspree.
 
 ---
 
 ## 📂 Estrutura de Arquivos
 
 ```text
-├── img/                       # Banco de imagens (Portfólio, logotipos e ícones)
-├── index.html                 # Estrutura principal e conteúdo do site
-├── styles.css                 # Estilização global, variáveis de cor e responsividade
-└── scripts.js                 # Comportamentos interativos e controle de menus
+├── assets/                    # Bibliotecas CSS, JS, fontes e imagens do Lightbox
+├── css/
+│   ├── fonts/ttf/             # Fontes usadas pelos estilos
+│   └── styles.css             # Estilos próprios e responsividade
+├── img/                       # Imagens, ícones e vídeo do portfólio
+├── js/
+│   ├── jquery.min.js
+│   ├── script.js              # Animações e interações
+│   └── scriptemail.js         # Integração do formulário
+└── index.html                 # Estrutura principal e conteúdo do site
 ```
-🚀 Como Visualizar Localmente
-O projeto é estático e não necessita de instaladores ou servidores pesados.
+## 🚀 Como visualizar localmente
 
-Clone o repositório em sua máquina:
-```
-Bash
-git clone [https://github.com/pablo-rafael/portfolio-designer.git](https://github.com/pablo-rafael/portfolio-designer.git)
-```
+O projeto é estático. Clone o repositório e abra `index.html` no navegador:
 
-Entre no diretório do projeto:
-```
-Bash
+```sh
+git clone https://github.com/pablo-rafael/portfolio-designer.git
 cd portfolio-designer
-Abra o arquivo index.html diretamente em seu navegador web de preferência.
 ```
+
+O formulário depende do serviço Formspree e de uma conexão com a internet.

@@ -1,4 +1,4 @@
-const newLocal = $((function ($) {
+$(function ($) {
 	$("form").submit(function (event) {
 		event.preventDefault();
 		$.ajax({
@@ -21,4 +21,4 @@ const newLocal = $((function ($) {
 			alert("Erro ao enviar email!");
 		});
 	});
-}));
+});

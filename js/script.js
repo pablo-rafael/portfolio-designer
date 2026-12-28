@@ -4,7 +4,7 @@ $(function() {
   let scrollTarget = '.skills';
   let alreadyRun = false;
 
-  $(window).on('scroll', (event) => {
+  $(window).on('scroll', () => {
 
     let scrollTop = $('html, body').scrollTop();
     let elementTop = $(scrollTarget).offset().top;
@@ -54,8 +54,6 @@ $(function() {
   }
 
   if (window.matchMedia('(min-width: 992px)').matches) {
-    console.log('Wide viewport');
-
     $('.experiencia .group-title').mouseenter(function() {
       $(this).closest('.col-lg-4').find('ul').slideDown();
     });
@@ -64,8 +62,6 @@ $(function() {
       $(this).closest('.col-lg-4').find('ul').slideUp();
     });
   } else {
-    console.log('Small viewport');
-
     $('.experiencia .group-title').click(function() {
 
 

@@ -117,11 +117,6 @@ img, video, embed {
 }
 
 /*skills*/
-.bars-container {
-  margin-top: 50px;
-  margin-bottom: 15px;
-}
-
 .bar-title, .bar-percent {
   font-size: 17px;
   line-height: 30px;
@@ -589,7 +584,7 @@ form input, form textarea {
 
 .bars-container {
   margin-top: 50px;
-  margin-bottom: 10px;
+  margin-bottom: 15px;
 }
 
 .navbar-toggler {
@@ -606,17 +601,17 @@ form input, form textarea {
   font-size: 27px;
 }
 
-.banner-area .container {
-  padding-left: 0;
-  padding-right: 0;
-}
-
 .pop-ups {
   padding: 25px;
 }
 
 .banner2 {
   width: 100%;
+}
+
+.banner-area .container {
+  padding-left: 0;
+  padding-right: 0;
 }
 
 @media(min-width: 984px) {
@@ -808,3 +803,83 @@ form input, form textarea {
 .tech-botoes { display: flex; flex-wrap: wrap;  margin-top: 20px; }
 .tech-botoes a { margin: 0 15px 10px 0; padding: 14px 28px; background-color: #70e332; color: black; font-family: Poppins-SemiBold; font-size: 13px; text-transform: uppercase; }
 .tech-botoes a:hover { background-color: white; color: black; text-decoration: none; }
+
+/* sobre mim: padding igual e foto centralizada com o texto */
+.about .container { padding: 24px; }
+.about .row { margin: 0; align-items: center; row-gap: 24px; }
+.about .row > div { padding: 0; }
+.about .profile, .about .parag { margin-bottom: 0; }
+.about .profile img { display: block; margin: 0 auto; }
+.about .t-sobre { margin-top: 0; }
+
+@media (min-width: 992px) {
+  .about .container { padding: 40px; }
+  .about .row { flex-wrap: nowrap; column-gap: 40px; }
+  .about .row > div:first-child { flex: 0 0 340px; max-width: 340px; }
+  .about .texto-b2 { flex: 1; max-width: none; margin-top: 0; }
+}
+
+/* sobre mim: ordem da lista no mobile */
+@media (max-width: 991px) {
+  .about .lista-s { display: flex; flex-direction: column; margin-bottom: 15px; }
+  .about .lista-s > div:nth-child(2) { order: 1; } /* Design gráfico */
+  .about .lista-s > div:nth-child(4) { order: 2; } /* Administração */
+}
+
+/* skills: ordem no mobile */
+@media (max-width: 767px) {
+  .skills .bars-container { flex-direction: column; flex-wrap: nowrap; }
+  .skills .bars-container > div { display: contents; }
+  .skills .bar { flex: none; padding: 0 15px; }
+  .skills .bars-container > div:nth-child(1) > .bar:nth-child(1) { order: -4; } /* HTML | CSS */
+  .skills .bars-container > div:nth-child(2) > .bar:nth-child(1) { order: -3; } /* JavaScript */
+  .skills .bars-container > div:nth-child(2) > .bar:nth-child(2) { order: -2; } /* Python */
+  .skills .bars-container > div:nth-child(1) > .bar:nth-child(2) { order: -1; } /* SQL */
+}
+
+/* projetos: alinhamento dos botões */
+.tech-projeto { display: flex; flex-direction: column; }
+.tech-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: auto; }
+.tech-botoes { align-items: center; gap: 10px 15px; }
+.tech-links a, .tech-botoes a { margin: 0; }
+
+@media (min-width: 768px) {
+  .tech-links, .tech-botoes { justify-content: flex-end; }
+}
+
+@media (max-width: 767px) {
+  .tech-botoes { justify-content: center; }
+}
+
+/* contato: ícones sociais */
+.social { margin-left: 0; align-items: center; }
+.social .ico { flex-shrink: 0; }
+.social .ico-github { display: block; width: 22px; text-align: center; font-size: 22px; line-height: 22px; color: #70e332; }
+.social .ico-github::before { content: "\f09b"; font-family: FontAwesome; font-style: normal; }
+
+/* contato: centralizado no mobile */
+@media (max-width: 767px) {
+  .contato .telefone, .contato .mail {
+    display: grid;
+    grid-template-columns: auto auto;
+    justify-content: center;
+    align-items: start;
+    column-gap: 12px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .contato .tel-ico, .contato .mail-ico { grid-column: 1; grid-row: 1; margin-top: 4px; }
+  .contato .ligue, .contato .t-mail { grid-column: 2; grid-row: 1; margin: 0; }
+  .contato .numero, .contato .end-mail { grid-column: 2; grid-row: 2; margin: 0; }
+  .contato .social { justify-content: center; margin-left: 0; margin-right: 0; padding-left: 0; }
+  .contato .social .ico:last-child { margin-right: 0; }
+}
+
+/* contato mobile: "Ligue" e "Email" na mesma linha esquerda */
+@media (max-width: 767px) {
+  .contato .telefone, .contato .mail { grid-template-columns: 30px 190px; }
+  .contato .tel-ico, .contato .mail-ico { justify-self: center; }
+}
+
+/* projetos: botões dos cards à direita em todas as telas */
+.tech-projeto .tech-links { justify-content: flex-end; }

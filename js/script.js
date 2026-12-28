@@ -9,13 +9,17 @@ $(function() {
     let scrollTop = $('html, body').scrollTop();
     let elementTop = $(scrollTarget).offset().top;
 
-    if ((scrollTop >= (elementTop - 300)) && alreadyRun == false) {
+    if ((scrollTop >= (elementTop - 1000)) && alreadyRun == false) {
       runRatioAnimator('#barCorelDraw', '#percentCorelDraw', 70);
       runRatioAnimator('#barAdobeillustrator', '#percentAdobeillustrator', 80);
       runRatioAnimator('#barAdobePhotoshop', '#percentAdobePhotoshop', 80);
       runRatioAnimator('#barAdobeIndesign', '#percentAdobeIndesign', 60);
       runRatioAnimator('#barAfterEffects', '#percentAfterEffects', 40);
       runRatioAnimator('#barAdobePremiere', '#percentAdobePremiere', 50);
+      runRatioAnimator('#barJavaScript', '#percentJavaScript', 40);
+      runRatioAnimator('#barHTMLCSS', '#percentHTMLCSS', 60);
+      runRatioAnimator('#barSQL', '#percentSQL', 10);
+      runRatioAnimator('#barPython', '#percentPython', 15);
       alreadyRun = true;
     }
 
@@ -26,6 +30,10 @@ $(function() {
       runRatioAnimator('#barAdobeIndesign', '#percentAdobeIndesign', 0);
       runRatioAnimator('#barAfterEffects', '#percentAfterEffects', 0);
       runRatioAnimator('#barAdobePremiere', '#percentAdobePremiere', 0);
+      runRatioAnimator('#barJavaScript', '#percentJavaScript', 0);
+      runRatioAnimator('#barHTMLCSS', '#percentHTMLCSS', 0);
+      runRatioAnimator('#barSQL', '#percentSQL', 0);
+      runRatioAnimator('#barPython', '#percentPython', 0);
       alreadyRun = false;
     }
 

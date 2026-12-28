@@ -24,8 +24,9 @@
           aria-label="Toggle navigation"><i class="fa fa-bars"></i></button>
         <div id="navbarResponsive" class="collapse navbar-collapse menu">
           <ul class="navbar-nav ml-auto">
-            <li><a href="#sobre">Sobre mim</a></li>
+            <li><a href="#sobre">Sobre mim</a></li>            
             <li><a href="#atuacao">Áreas de atuação</a></li>
+            <li><a href="#tech">Tech</a></li>
             <li><a href="#portfolio">Portfólio</a></li>
             <li><a href="#contato">Contato</a></li>
           </ul>
@@ -50,25 +51,20 @@
       <div class="row">
         <div class="col-sm-12 col-md-6 col-lg-6">
           <div class="profile text-sm-center">
-            <img src="./img/profile-person.png" />
+            <img class="img-fluid" src="./img/profile-person.png" />
           </div>
         </div>
         <div class="col-sm-12 col-md-6 col-lg-6 texto-b2">
-          <p class="t-sobre">Sobre mim</p>
-          <p class="t-apres">Sou Pablo Rafael e sou designer</p>
-          <p class="parag">Profissional em transição para Tecnologia e Dados, com foco em Análise de Dados / BI e Desenvolvimento Front-end. Graduando em Administração de Empresas (UNIFOR) com formação em Design gráfico mais de 14 anos de experiência prévia em design digital e web, o que garante forte diferencial em UI/UX, Data Storytelling e usabilidade de dashboards. Experiência prática em processos de ETL, criação de relatórios gerenciais em Power BI e otimização de fluxos produtivos em ambientes digitais. Conhecimentos em HTML, CSS, JavaScript, Python (básico), SQL (básico) e versionamento com Git/GitHub, além de estudos em Quality Assurance (QA) e automação com IA. </p>
+          <h1 class="t-sobre">Sobre mim</h1>
+          <h2 class="t-apres">Sou Pablo Rafael e sou designer</h2>
           <div class="lista-s">
-            <div><a><strong>Cidade:</strong> Fortaleza</a></div>
-            <div><a><strong>Estado:</strong> Ceará</a></div>
-            <div><a><strong>Formação:</strong> Univers. Estácio de Sá</a></div>
-            <div><a><strong>Email:</strong> prfoose@gmail.com</a></div>
-            <div><a><strong>Fone:</strong> +55 85 99970.2471</a></div>
             <div><a><strong>Idade:</strong> 35</a></div>
-            <div><a><strong>País:</strong> Brasil</a></div>
-            <div><a><strong>Facebook:</strong> @prfrankln19</a></div>
-            <div><a><strong>Instagram:</strong> @prfrankln19</a></div>
-            <div><a><strong>Behance:</strong> behance.net/prfranklin</a></div>
+            <div><a><strong>Design gráfico:</strong> Estácio FIC (2017.1)</a></div>
+            <div><a><strong>Localização:</strong> Fortaleza CE, Brasil</a></div>            
+            <div><a><strong>Administração:</strong> UNIFOR (2028.1)</a></div>
           </div>
+          <p class="parag">Profissional em transição para Tecnologia e Dados, com foco em Análise de Dados / BI e Desenvolvimento Front-end. Graduando em Administração de Empresas (UNIFOR) com formação em Design gráfico mais de 14 anos de experiência prévia em design digital e web, o que garante forte diferencial em UI/UX, Data Storytelling e usabilidade de dashboards. Experiência prática em processos de ETL, criação de relatórios gerenciais em Power BI e otimização de fluxos produtivos em ambientes digitais. Conhecimentos em HTML, CSS, JavaScript, Python (básico), SQL (básico) e versionamento com Git/GitHub, além de estudos em Quality Assurance (QA) e automação com IA. </p>
+          
         </div>
       </div>
     </div>
@@ -76,6 +72,26 @@
   <div class="container skills">
     <div class="row bars-container">
       <div class="col-sm-12 col-md-6 col-lg-6">
+        <div class="bar">
+          <div class="bar-info">
+            <div class="bar-title">HTML | CSS</div>
+            <div class="bar-percent" id="percentHTMLCSS">0%</div>
+          </div>
+          <div class="bar-empty">
+            <div class="bar-fill" id="barHTMLCSS"></div>
+          </div>
+        </div>
+
+        <div class="bar">
+          <div class="bar-info">
+            <div class="bar-title">SQL</div>
+            <div class="bar-percent" id="percentSQL">0%</div>
+          </div>
+          <div class="bar-empty">
+            <div class="bar-fill" id="barSQL"></div>
+          </div>
+        </div>
+
         <div class="bar">
           <div class="bar-info">
             <div class="bar-title">Corel DRAW</div>
@@ -103,8 +119,29 @@
             <div class="bar-fill" id="barAdobePhotoshop"></div>
           </div>
         </div>
+        
       </div>
       <div class="col-sm-12 col-md-6 col-lg-6">
+        <div class="bar">
+          <div class="bar-info">
+            <div class="bar-title">JavaScript</div>
+            <div class="bar-percent" id="percentJavaScript">0%</div>
+          </div>
+          <div class="bar-empty">
+            <div class="bar-fill" id="barJavaScript"></div>
+          </div>
+        </div>
+
+        <div class="bar">
+          <div class="bar-info">
+            <div class="bar-title">Python</div>
+            <div class="bar-percent" id="percentPython">0%</div>
+          </div>
+          <div class="bar-empty">
+            <div class="bar-fill" id="barPython"></div>
+          </div>
+        </div>
+
         <div class="bar">
           <div class="bar-info">
             <div class="bar-title">Adobe Indesign</div>
@@ -132,9 +169,13 @@
             <div class="bar-fill" id="barAdobePremiere"></div>
           </div>
         </div>
+        
+        
       </div>
     </div>
   </div>
+
+  <!--seção atuação-->
   <div id="atuacao" class="atuacao">
     <div id="experiencia" class="container mb-4 experiencia">
       <div class="row no-gutters">
@@ -170,9 +211,9 @@
               <li><a>Python (básico)</a></li>
               <li><a>Full Stack (básico)</a></li>
               <li><a>Analista de Q.A.</a></li>
+              <li><a>Gestão de Projetos</a></li>
+              <li><a>Engenharia de Dados e ML (61h)</a></li>
               <li><a>Web Design</a></li>
-              <li><a>Téc. em Hardware</a></li>
-              <li><a>Programador Jr.</a></li>
             </ul>
           </div>
         </div>
@@ -193,6 +234,7 @@
         </div>
       </div>
     </div>
+    
     <div class="container box-atuacao">
       <div class="row">
         <div class="col-sm-12 col-md-12 col-lg-12 texto-at">
@@ -227,6 +269,63 @@
       </div>
     </div>
   </div>
+
+  <!--seção tech-->
+  <section id="tech" class="tech">
+    <div class="container">
+      <h2>Tecnologia e Dados</h2>
+      <p class="tech-intro">Do design aos dados: transformo informações e interfaces em soluções claras e orientadas ao negócio.</p>
+      <div class="row">
+        <div class="col-sm-12 col-md-4">
+          <div class="tech-skill">
+            <h3>Dados e BI</h3>
+            <p>Power BI, Excel avançado, ETL, SQL (básico) e Python (básico).</p>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-4">
+          <div class="tech-skill">
+            <h3>Front-end</h3>
+            <p>HTML5, CSS3, JavaScript, design responsivo, UI/UX, Git e GitHub.</p>
+          </div>
+        </div>
+        <div class="col-sm-12 col-md-4">
+          <div class="tech-skill">
+            <h3>Negócios e qualidade</h3>
+            <p>Métricas e KPIs, gestão de projetos, processos e fundamentos de QA.</p>
+          </div>
+        </div>
+      </div>
+      <h3 class="tech-subtitulo">Projetos</h3>
+      <div class="row">
+        <div class="col-sm-12 col-md-6">
+          <article class="tech-projeto">
+            <h4>Analítica para Negócios</h4>
+            <h6>Projeto acadêmico</h6>
+            <p>Análise de dados imobiliários (California Housing) com Python e Machine Learning, apresentada em uma interface web.</p>
+            <div class="tech-links">
+              <a href="https://pablo-rafael.github.io/analitica_para_negocios/" target="_blank" rel="noopener">Abrir projeto</a>
+              <a href="https://github.com/pablo-rafael/analitica_para_negocios" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </article>
+        </div>
+        <div class="col-sm-12 col-md-6">
+          <article class="tech-projeto">
+            <h4>Calculadora Online</h4>
+            <h6>Projeto acadêmico</h6>
+            <p>Calculadora web interativa para praticar lógica de programação e layout responsivo.</p>
+            <div class="tech-links">
+              <a href="https://github.com/pablo-rafael/CALCULADORA-ONLINE-G766" target="_blank" rel="noopener">Ver código</a>
+            </div>
+          </article>
+        </div>
+      </div>
+      <div class="tech-botoes">
+        <a href="https://github.com/pablo-rafael" target="_blank" rel="noopener">Meu GitHub</a>
+        <a href="https://www.linkedin.com/in/pablo-rafael/" target="_blank" rel="noopener">Meu LinkedIn</a>
+      </div>
+    </div>
+  </section>
+  
   <div id="portfolio" class="top-sobre"></div>
   <section class="portfolio">
     <div class="container">
@@ -343,7 +442,7 @@
           <div class="telefone">
             <img class="tel-ico" src="./img/telefone.png" />
             <p class="ligue">Ligue</p>
-            <p class="numero">+55 85 99688.9541</p>
+            <p class="numero">+55 85 99970.2471</p>
           </div>
           <div class="mail">
             <img class="mail-ico" src="./img/email.png" />
